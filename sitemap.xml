@@ -2,34 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lter.github.io/workshop-quarto/index.html</loc>
-    <lastmod>2026-09-23T14:49:57.382Z</lastmod>
+    <lastmod>2026-12-02T20:47:25.767Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lter.github.io/workshop-quarto/from-scratch.html</loc>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
   </url>
   <url>
     <loc>https://lter.github.io/workshop-quarto/edit.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
   </url>
   <url>
-    <loc>https://lter.github.io/workshop-quarto/customize.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <loc>https://lter.github.io/workshop-quarto/callouts/repo-name.html</loc>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
   </url>
   <url>
     <loc>https://lter.github.io/workshop-quarto/background.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <lastmod>2026-12-02T20:47:25.751Z</lastmod>
   </url>
   <url>
     <loc>https://lter.github.io/workshop-quarto/add.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <lastmod>2026-12-02T20:47:25.751Z</lastmod>
   </url>
   <url>
-    <loc>https://lter.github.io/workshop-quarto/create.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <loc>https://lter.github.io/workshop-quarto/callouts/repo-housekeeping.html</loc>
+    <lastmod>2026-12-02T20:47:25.751Z</lastmod>
   </url>
   <url>
-    <loc>https://lter.github.io/workshop-quarto/deploy.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <loc>https://lter.github.io/workshop-quarto/customize.html</loc>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
   </url>
   <url>
     <loc>https://lter.github.io/workshop-quarto/format.html</loc>
-    <lastmod>2026-09-23T14:49:57.366Z</lastmod>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lter.github.io/workshop-quarto/from-template.html</loc>
+    <lastmod>2026-12-02T20:47:25.752Z</lastmod>
   </url>
 </urlset>
