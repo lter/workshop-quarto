@@ -1,0 +1,64 @@
+---
+title: "Create From Template"
+---
+
+:::{.callout-tip icon="false" collapse="false"}
+### {{< fa brain >}} Learning Objectives
+
+By the end of this module, you will be able to:
+
+- <u>Create</u> a Quarto website from an existing template
+- <u>Explain</u> the anatomy of a working website
+- <u>Describe</u> the purpose of GitHub Actions (GHAs)
+
+:::
+
+## Make the Repository
+
+Even when you start from a template, you need a GitHub repository to house your website's content. How you do this depends on your relationship to the owner of the template repository you want to use--in this case [the LTER Network's GitHub organization](https://github.com/lter).
+
+Click the tab that applies to you and follow the instructions within.
+
+:::{.panel-tabset}
+### I'm a Member of the Organization
+
+Awesome! Go to the template GitHub repository you want to use (in this case, [lter/quarto-website-template](https://github.com/lter/quarto-website-template)) and **click the "Use this template" button**.
+
+![](images/template-01.png){fig-alt="Screenshot of the top part of a template GitHub repository's landing page with a large 'use this template' button" .lightbox}
+
+In the resulting page, **it is _crucial_ that you <u>click 'on' the toggle to include all branches from the template</u>.** We'll need both branches so that your repository automatically becomes a website.
+
+::::{.callout-warning icon=false}
+### Repository Name & Website URL Aside
+
+:::{.panel-tabset}
+#### Rule
+The name you pick for your repository (and whose GitHub account owns that repository) determines the URL for the website hosted there! See below for some examples.
+
+Generic: github.com/**<span style="color:purple">owner</span>**/**<span style="color:orange">repository</span>** &nbsp;&nbsp; {{< fa arrow-right >}} &nbsp;&nbsp; **<span style="color:purple">owner</span>**.github.io/**<span style="color:orange">repository</span>**
+
+Specific: github.com/**<span style="color:purple">lter</span>**/**<span style="color:orange">workshop-quarto</span>** &nbsp;&nbsp; {{< fa arrow-right >}} &nbsp;&nbsp; **<span style="color:purple">lter</span>**.github.io/**<span style="color:orange">workshop-quarto</span>**
+
+So, think about a repository name that will make your URL informative without being overly long if someone needs to type it manually.
+
+#### Exception
+
+**There is one critical exception to this rule** for how the website URL is related to the GitHub repository's name! If the _repository name_ is "owner.github.io" then that will also be the URL for the website (i.e., the "owner" part gets dropped from the URL to simplify things). See below for some examples.
+
+Generic: github.com/**<span style="color:purple">owner</span>**/**<span style="color:orange">owner.github.io</span>** &nbsp;&nbsp; {{< fa arrow-right >}} &nbsp;&nbsp; **owner.github.io**
+
+Specific: github.com/**<span style="color:purple">njlyon0</span>**/**<span style="color:orange">njlyon0.github.io</span>** &nbsp;&nbsp; {{< fa arrow-right >}} &nbsp;&nbsp; **njlyon0.github.io**
+
+:::
+::::
+
+![](images/template-02.png){fig-alt="Screenshot of the 'new Github repository' dialogue menu where 'include all branches' is toggled on and the template repository is being used" width="60%" fig-align="center" .lightbox}
+
+Once you're happy with your settings, **click "Create repository".**
+
+### I'm Not a Member
+
+Either "fork" the repository (for more on that, see [here](https://lter.github.io/workshop-github/forks.html)) or manually copy over all the files to a fresh new repository. Neither option is perfect and starting from scratch may honestly be less error-prone and easier.
+
+:::
+
