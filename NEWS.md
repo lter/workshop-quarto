@@ -1,8 +1,7 @@
-## Development Version
+## Version 3.0
 
-Changes from the preceding version/GitHub release are listed below as they are made.
-
-- No changes from preceding version (yet)
+- Streamlines 'create a website' facets to use the LTER-branded template website (see <https://github.com/lter/quarto-website-template>) and then explain that anatomy
+- Includes a 'from scratch' option for building a website that centralizes much of the old content
 
 ## Version 2.0
 
