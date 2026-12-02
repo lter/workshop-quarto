@@ -31,15 +31,15 @@ website:
     contents: 
       - text: "Workshop Home"
         href: index.qmd
-      - section: "Create"
+      - text: "Quarto Background"
+        href: background.qmd
+      - section: "Create a Website"
         contents:
-         - text: "Quarto Background"
-           href: background.qmd
-         - text: "Make Structure"
-           href: create.qmd
-         - text: "Deploy via GitHub"
-           href: deploy.qmd
-      - section: "Edit"
+         - text: "From Template"
+           href: from-template.qmd         
+         - text: "From Scratch"
+           href: from-scratch.qmd
+      - section: "Edit a Website"
         contents: 
          - text: "Add a Page"
            href: add.qmd

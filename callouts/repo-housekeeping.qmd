@@ -1,0 +1,9 @@
+After the GitHub Action completes, your website is live but you'll need to take an extra step to make that link directly-accessible from the landing page of the repository. To start **click the gear ({{< fa gear >}}) icon next to "About" in the right sidebar of the repository**.
+
+![](images/about-mod-01.png){fig-alt="Screenshot of the pop-up menu that allows editing the 'About' sidebar of a GitHub repository with all fields left at defaults" width="60%" fig-align="center" .lightbox}
+
+In the resulting pop-up menu, **check the box for "Use your GitHub Pages website"** under the "Website" field. Feel free to customize the other fields however you'd like! When you're done, **click the "Save changes" button** to close this menu and update your "About" sidebar.
+
+![](images/about-mod-02.png){fig-alt="Screenshot of the 'About' sidebar of a GitHub repository with a GitHub Pages website included" fig-align="center" width="40%" .lightbox}
+
+You should now see the website in the "About" sidebar of the repository!

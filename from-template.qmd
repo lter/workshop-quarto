@@ -1,0 +1,163 @@
+---
+title: "Create From Template"
+---
+
+:::{.callout-tip icon="false" collapse="false"}
+### {{< fa brain >}} Learning Objectives
+
+By the end of this module, you will be able to:
+
+- <u>Create</u> a Quarto website from an existing template
+- <u>Explain</u> the anatomy of a working website
+- <u>Describe</u> the purpose of GitHub Actions (GHAs)
+
+:::
+
+## Make the Repository
+
+Even when you start from a template, you need a GitHub repository to house your website's content. How you do this depends on your relationship to the owner of the template repository you want to use--in this case [the LTER Network's GitHub organization](https://github.com/lter).
+
+Click the tab that applies to you and follow the instructions within.
+
+:::{.panel-tabset}
+### I'm a Member of the Organization
+
+Awesome! Go to the template GitHub repository you want to use (in this case, [lter/quarto-website-template](https://github.com/lter/quarto-website-template)) and **click the "Use this template" button**.
+
+![](images/template-01.png){fig-alt="Screenshot of the top part of a template GitHub repository's landing page with a large 'use this template' button" .lightbox}
+
+In the resulting page, **it is _crucial_ that you <u>click 'on' the toggle to include all branches from the template</u>.** We'll need both branches so that your repository automatically becomes a website.
+
+![](images/template-02.png){fig-alt="Screenshot of the 'new Github repository' dialogue menu where 'include all branches' is toggled on and the template repository is being used" width="60%" fig-align="center" .lightbox}
+
+Once that's done, **name your repository** and add a description. Also, set it to "Public".
+
+{{< include /callouts/repo-name.qmd >}}
+
+![](images/template-03.png){fig-alt="Screenshot of the 'new Github repository' dialogue where the repository has a name, description text, and is set to 'Public'" width="60%" fig-align="center" .lightbox}
+
+Once you're happy with all of your settings, **click "Create repository".**
+
+### I'm Not a Member
+
+Either "fork" the repository (for more on that, see [here](https://lter.github.io/workshop-github/forks.html)) or manually copy over all the files to a fresh new repository. Neither option is perfect and starting from scratch may honestly be less error-prone and easier.
+
+:::
+
+## Navigate the Repository
+
+The above steps should automatically create a working website in your new repository! So, all that's left for us to do is understand the core architecture of the repository well enough to edit it. **Check out the explanations for a brief explanation of some of the major components.**
+
+### Fundamental Structure
+
+These are _required_ for your website to work at all.
+
+:::{.panel-tabset}
+### index.qmd
+
+This Quarto file is the home page of your website. When someone visits your website at **<span style="color:purple">owner</span>.github.io/<span style="color:orange">repository</span>**, this is the page they will land on. Keep that in mind when you edit it.
+
+Note too that it has to be called _exactly_ "index.qmd". If you rename this file, strange things will happen (so don't).
+
+### _quarto.yml
+
+This YAML file (more on YAML in the [background bit of this workshop](https://lter.github.io/workshop-quarto/background.html)) is what ties together all of the separate `.qmd` files and makes them behave as a website. Just like the index.qmd file, this file _must_ be named the way it is.
+
+The syntax may feel a little strange but you'll learn a lot through experimentation as you practice. For the moment, scan through and note the lines that reference Quarto files. **Note that indentation matters!** If you edit this file, be careful to use the right amount of indents in each line.
+:::
+
+### Non-Critical Content
+
+The below pieces are nice to have but aren't _required_.
+
+:::{.panel-tabset}
+### `content/`
+
+The Quarto files in this folder are what will become the pages of your website (other than the home page). There URLs will be 
+**<span style="color:purple">owner</span>.github.io/<span style="color:orange">repository</span>/folder/page.html** so when you make your files, try to balance brevity and clarity.
+
+This template puts all of the images for the website in an `images/` subfolder this folder. Consider how that affects file paths to images from the home page versus from a Quarto file that's already in the `content/` folder.
+
+### 404.qmd
+
+This file is _technically_ optional but is convenient! When someone visits your page through a link that no longer works, they'll be redirected to this page instead of given GitHub's generic 404 page. Such a user will then still have access to the navbar and sidebar of the website and can click around to find what they're actually looking for much more easily.
+:::
+
+### Deployment
+
+The content described below is how your repository becomes a living website that people can visit. It's part of a larger computer science world called "continuous integration" or "CI".
+
+:::{.panel-tabset}
+### .github/workflows/_publish.yml
+
+This is another YAML file that tells GitHub "when someone pushes to this repository, update the website". There are ways of accomplishing this manually but doing it this way is easier for you and for any collaborators for whom learning a new code language is not a joy.
+
+To get a little more technical, this file triggers a GitHub Action (GHA) each time there's a push to the `main` branch (the default). You can edit the contents of _publish.yml to change that behavior but be aware that it's risky if you don't have a strong foundation in understanding this kind of syntax.
+
+You can change the name of this _file_, but the _folders_ have to be exactly `.github/workflows/` because that's where GitHub is "looking for" this kind of instruction.
+
+:::
+
+### Cosmetic Facets
+
+This stuff is decidedly optional but can be nice for adding some personal flair to your website.
+
+:::{.panel-tabset}
+### _extensions/
+
+Quarto supports a wide variety of "extensions" that are essentially the Quarto website equivalent of an R/Python library. They are nicely pre-packaged tools that perform some specific purpose. **You should not edit these manually!** Instead, find the original source of the extension (typically a GitHub repository) and install an update to change its behavior. If you do not want an extension, simply delete its subfolder of `_extensions/`.
+
+This template starts you off with two extensions:
+
+1. The Font Awesome extension so that you can include fun, free icons. It's source repository is [quarto-ext/fontawesome](https://github.com/quarto-ext/fontawesome#readme)
+2. The files that give your template website the nice LTER-branded color schemes. It's source repository is [lter/lter_scss-theme](https://github.com/lter/lter_scss-theme#readme)
+
+More on extensions in general [here](https://quarto.org/docs/extensions/).
+
+:::
+
+## Experiment Locally
+
+You _can_ experiment by editing things locally, pushing them, and seeing whether your website breaks, but there are better (and safer) ways of 'learning by doing'. **Once you clone your website repository, you can "preview" your website on your computer** (i.e., "locally") to make sure everything works as desired.
+
+We can do this by running the following {{< fa terminal >}} command line snippet.
+
+```sh
+quarto preview
+```
+
+This should create a new tab in your default browser application that shows a living version of what your website will look like after GitHub starts hosting it. The preview will keep going until you manually stop it (from the Terminal pane with the `Ctrl + C` keyboard shortcut) so feel free to make edits to the index.qmd, _quarto.yml, or anything in the `content/` folder and see what happens.
+
+The preview will automatically update a few moments after each time you save edits to any of those files. So, I recommend leaving the preview running the entire time you are editing and periodically check there to make sure everything is working as desired (e.g., embedded images show up as desired, text formats correctly)
+
+:::{.callout-important icon="false"}
+### Faux Preview
+
+In Positron and RStudio, there's a misleading "Preview" button in the IDE's user interface when you have a Quarto file open. **This does not do what you want so DO NOT CLICK IT.** Instead, run the command line code from the code chunk above.
+
+:::
+
+## Render the Website
+
+Once you're happy with the preview, it's a good call to **completely render the website** just to make sure all of your most recent edits are captured. You can do this with the following {{< fa terminal >}} command line code.
+
+```sh
+quarto render
+```
+
+This may create a `docs/` folder and a `_freeze/` folder depending on whether you have code chunks in any of your .qmd files (or anything else requiring computation). `docs/` will show up in your file explorer but _not_ the area reflecting Git because of how the `.gitignore` is set up. `_freeze/`, on the other hand, should show up in both locations if it is created during rendering.
+
+**Commit _all_ files in the `_freeze/` folder as well as any files you edited manually.** Make sure to push all of those commits directly.
+
+:::{.callout-important icon="false"}
+### Website Deployment Fails
+
+99.999% of the time when your GitHub Action for website deployment fails, it's because you forgot to (re-)render your website and/or didn't commit the contents of the `_freeze/` folder. 
+
+It _will_ happen to you so try to build the habit space of double checking early.
+
+:::
+
+## GitHub Housekeeping
+
+{{< include /callouts/repo-housekeeping.qmd >}}
