@@ -28,6 +28,10 @@ Awesome! Go to the template GitHub repository you want to use (in this case, [lt
 
 In the resulting page, **it is _crucial_ that you <u>click 'on' the toggle to include all branches from the template</u>.** We'll need both branches so that your repository automatically becomes a website.
 
+![](images/template-02.png){fig-alt="Screenshot of the 'new Github repository' dialogue menu where 'include all branches' is toggled on and the template repository is being used" width="60%" fig-align="center" .lightbox}
+
+Once that's done, **name your repository** and add a description. Also, set it to "Public".
+
 ::::{.callout-warning icon=false}
 ### Repository Name & Website URL Aside
 
@@ -52,13 +56,15 @@ Specific: github.com/**<span style="color:purple">njlyon0</span>**/**<span style
 :::
 ::::
 
-![](images/template-02.png){fig-alt="Screenshot of the 'new Github repository' dialogue menu where 'include all branches' is toggled on and the template repository is being used" width="60%" fig-align="center" .lightbox}
+![](images/template-03.png){fig-alt="Screenshot of the 'new Github repository' dialogue where the repository has a name, description text, and is set to 'Public'" width="60%" fig-align="center" .lightbox}
 
-Once you're happy with your settings, **click "Create repository".**
+Once you're happy with all of your settings, **click "Create repository".**
 
 ### I'm Not a Member
 
 Either "fork" the repository (for more on that, see [here](https://lter.github.io/workshop-github/forks.html)) or manually copy over all the files to a fresh new repository. Neither option is perfect and starting from scratch may honestly be less error-prone and easier.
 
 :::
+
+
 
