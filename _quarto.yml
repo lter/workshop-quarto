@@ -31,10 +31,14 @@ website:
     contents: 
       - text: "Workshop Home"
         href: index.qmd
-      - section: "Create"
+      - text: "Quarto Background"
+        href: background.qmd
+      - section: "Create..."
         contents:
-         - text: "Quarto Background"
-           href: background.qmd
+         - text: "From Template"
+           href: from-template.qmd         
+         - text: "From Scratch"
+           href: from-scratch.qmd
          - text: "Make Structure"
            href: create.qmd
          - text: "Deploy via GitHub"
