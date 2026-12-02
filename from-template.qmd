@@ -46,3 +46,6 @@ Either "fork" the repository (for more on that, see [here](https://lter.github.i
 
 
 
+## GitHub Housekeeping
+
+{{< include /callouts/repo-housekeeping.qmd >}}
