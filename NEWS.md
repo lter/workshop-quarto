@@ -1,3 +1,7 @@
+## Development Version
+
+- No changes (yet) from the prior version
+
 ## Version 3.0
 
 - Streamlines 'create a website' facets to use the LTER-branded template website (see <https://github.com/lter/quarto-website-template>) and then explain that anatomy
