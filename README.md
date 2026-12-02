@@ -7,7 +7,7 @@
 We hope this workshop is useful to you and encourage you to use these materials! If you do use these materials, please use the following citation:
 
 ```
-Lyon, N.J. (2026). Creating Websites with Quarto (v2.0). Zenodo. https://doi.org/10.5281/zenodo.20416930
+Lyon, N.J. (2026). Creating Websites with Quarto (v3.0). Zenodo. https://doi.org/10.5281/zenodo.20416930
 ```
 
 ## Funding Acknowledgment
